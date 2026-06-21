@@ -7,3 +7,9 @@ A tiny example project for practicing pull requests.
 ```
 python3 greet.py
 ```
+
+## Expected output
+
+```
+Hello, World!
+```
